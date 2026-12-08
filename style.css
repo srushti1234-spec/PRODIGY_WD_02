@@ -1,0 +1,72 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #141e30, #243b55);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.stopwatch-container {
+    background: white;
+    padding: 40px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+h1 {
+    color: #243b55;
+    margin-bottom: 25px;
+}
+
+.timer {
+    font-size: 45px;
+    font-weight: bold;
+    color: #141e30;
+    margin-bottom: 30px;
+}
+
+.buttons button {
+    padding: 12px 22px;
+    margin: 5px;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+#startBtn {
+    background: #28a745;
+}
+
+#pauseBtn {
+    background: #f0ad4e;
+}
+
+#resetBtn {
+    background: #dc3545;
+}
+
+.buttons button:hover {
+    opacity: 0.8;
+}
+
+@media (max-width: 480px) {
+    .stopwatch-container {
+        padding: 25px 15px;
+        width: 90%;
+    }
+
+    .timer {
+        font-size: 35px;
+    }
+}
